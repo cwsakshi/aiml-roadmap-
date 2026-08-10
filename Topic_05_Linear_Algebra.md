@@ -1,4 +1,4 @@
-# Topic 5 — Linear Algebra
+# __Topic 5 — Linear Algebra__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: Geometric intuition • Matrix operations • Vector spaces • Eigenvalues/eigenvectors • SVD • ML applications
