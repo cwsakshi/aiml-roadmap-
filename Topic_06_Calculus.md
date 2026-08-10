@@ -136,7 +136,7 @@ How much does A affect C?
 dC/dA = (dC/dB) × (dB/dA)
 ```
 
-### Concrete Example
+### Concrete Example:
 ```python
 x  = 2.0
 w1 = 3.0
