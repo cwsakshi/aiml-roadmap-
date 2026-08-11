@@ -1,4 +1,4 @@
-# Topic 3 — Pandas
+# __Topic 3 — Pandas__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: DataFrame operations • Data manipulation • Performance optimization • Real-world data cleaning • GroupBy & merge
@@ -81,7 +81,7 @@ df = pd.DataFrame(data)
 
 ---
 
-## Loading Real Data — Your First 5 Moves, Every Time
+## Loading Real Data : Your First 5 Moves, Every Time
 
 ```python
 df = pd.read_csv("customers.csv")
