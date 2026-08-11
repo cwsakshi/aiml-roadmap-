@@ -1,4 +1,4 @@
-# Topic 2 — NumPy
+# __Topic 2 — NumPy__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: Array thinking vs iteration • Vectorization • Broadcasting • Memory efficiency • Universal functions
