@@ -5,7 +5,7 @@ Subtopics: Reading code (not just writing) • Code comprehension & debugging �
 
 ---
 
-## The Core Idea
+## The Core Idea:
 
 Everyone thinks Python is about *writing* code. But as an AI/ML engineer, the most valuable skill is **reading and understanding code written by others.**
 
@@ -16,7 +16,7 @@ Why?
 
 ---
 
-## 1. Variables and Data Types
+## 1. Variables and Data Types:
 
 ```python
 # Basic types
@@ -34,7 +34,7 @@ person = {"name": "Rahul", "age": 25}   # dictionary — key:value pairs
 
 ---
 
-## 2. Loops — and Why You'll Eventually Stop Using Them
+## 2. Loops — and Why You'll Eventually Stop Using Them:
 
 ```python
 numbers = [1, 2, 3, 4, 5]
@@ -53,7 +53,7 @@ That's a **150x speed difference**. You learn loops — then learn to stop using
 
 ---
 
-## 3. Functions — Reusable Blocks of Logic
+## 3. Functions — Reusable Blocks of Logic:
 
 ```python
 def calculate_accuracy(correct, total):
