@@ -1,4 +1,4 @@
-# Topic 6 — Calculus
+# __Topic 6 :— Calculus__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: Derivatives & partial derivatives • Chain rule (backprop foundation) • Gradient intuition • Optimization fundamentals • Integrals for probability
