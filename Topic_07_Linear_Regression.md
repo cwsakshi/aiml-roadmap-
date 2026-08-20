@@ -1,4 +1,4 @@
-# Topic 7 — Linear Regression (Deep Dive — Compression Anchor ⚓)
+# __Topic 7 — Linear Regression (Deep Dive — Compression Anchor ⚓)__
 
 **Phase 1 | Month 2 | Classical ML**
 Subtopics: Mathematical foundations • Assumptions & violations • Failure modes • Cost functions • Regularization (Ridge/Lasso) • Residual analysis
@@ -7,7 +7,7 @@ Subtopics: Mathematical foundations • Assumptions & violations • Failure mod
 
 ---
 
-## Start With The Real Problem
+## Start With The Real Problem:
 
 A real estate company wants to predict house prices from historical data:
 
@@ -23,7 +23,7 @@ Business question: **"A new house is 1800 sqft. What should we price it at?"**
 
 ---
 
-## Part 1 — The Equation
+## Part 1 — The Equation:
 
 ```
 ŷ = w₁x + w₀
