@@ -1,4 +1,4 @@
-# Topic 4 — Statistics
+# __Topic 4 — Statistics__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: Quantifying uncertainty • Hypothesis testing • Probability distributions • Sampling • Confidence intervals • Bayesian thinking
