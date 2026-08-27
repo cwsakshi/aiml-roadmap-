@@ -1,4 +1,4 @@
-# Topic 1 : Python Fundamentals
+# __Topic 1 : Python Fundamentals__
 
 **Phase 1 | Month 1 | The Reasoning Layer**
 Subtopics: Reading code (not just writing) • Code comprehension & debugging • Best practices & organization
