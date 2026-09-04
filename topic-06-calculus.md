@@ -1,4 +1,4 @@
-# Topic 6: Calculus (Foundation for Backpropagation)
+# __Topic 6: Calculus (Foundation for Backpropagation)__
 
 **Phase:** 1 — Foundation | **Depth:** Standard | **Status:** ✅ Done
 
