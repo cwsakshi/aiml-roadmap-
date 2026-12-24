@@ -5,7 +5,7 @@ Subtopics: Derivatives & partial derivatives • Chain rule (backprop foundation
 
 ---
 
-## The Core Question
+## --The Core Question__
 
 A neural network has millions of weights. When the output is wrong, it can't just guess:
 - Which of those millions of weights caused the error?
